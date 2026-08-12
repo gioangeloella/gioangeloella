@@ -3,9 +3,9 @@
 Content Design Architect. I design the infrastructure and systems that 
 enable product and engineering teams to write well at scale.
 
-- Currently: building a content system from the ground up at Clover
+- Currently: Building a content system from the ground up at Clover
 - Writing about content design, AI infrastructure, and the shift from
-  practitioner to architect
+  one-to-one contribution (practitioner) to one-to-many (architect)
 - Published in UX Content Collective
 
 **Toolkit:** [Content System Toolkit](https://github.com/gioangeloella/content-system-toolkit) —
