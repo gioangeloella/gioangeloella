@@ -8,5 +8,5 @@ enable product and engineering teams to write well at scale.
   practitioner to architect
 - Published in UX Content Collective
 
-**Toolkit:** [Content System Toolkit](../content-system-toolkit) —
+**Toolkit:** [Content System Toolkit](https://github.com/gioangeloella/content-system-toolkit) —
 reusable frameworks for building content systems.
